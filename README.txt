@@ -1,19 +1,33 @@
-JUHUAN HE — PORTFOLIO V2
+JUHUAN HE PORTFOLIO — VERSION 3
 
-Upload index.html and the entire images folder to the root of your GitHub Pages repository.
+Upload the CONTENTS of this folder to the ROOT of your GitHub Pages repository.
 
-Folder structure:
+Required structure:
   index.html
+  styles.css
+  script.js
   images/
     stage-portrait.jpeg
     paris.jpeg
-    piano-performance.jpeg
-    ensemble.jpeg
+  pages/
+    about.html
+    works.html
+    performance.html
+    experience.html
+    projects.html
+    contact.html
 
-The site uses relative image paths, so keep the images folder beside index.html.
-External links included: email, YouTube, Instagram, RedNote, GitHub.
-WeChat accounts are displayed by name; add public URLs or QR images later if desired.
+Architecture:
+- index.html is the main landing page.
+- Each section has its own HTML page in /pages.
+- styles.css contains the shared visual design.
+- script.js contains shared JavaScript.
+- The top navigation appears on every page and links directly to each section.
 
-Note: The Simple Step card currently links to your YouTube channel, not a specific video,
-because an individual video URL was not supplied. The composition/arrangement cards use
-email inquiry links until you provide public score/audio links.
+Changes requested:
+- Sections 02 onward do not use the supplied photos.
+- Section 03 Performance is intentionally a placeholder for future content.
+- GitHub account is not shown in Connect.
+- Home, About, Works, Performance, Experience, Projects, and Connect each have a separate page.
+
+Keep the folder names and relative locations unchanged.
