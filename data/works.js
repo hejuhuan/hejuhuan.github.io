@@ -60,9 +60,9 @@ window.PORTFOLIO_WORKS = [
   },
   {
     "title": "Hello, Z-Loong!",
-    "year": "2024",
+    "year": "2025",
     "category": "Orchestral Scoring",
-    "description": "Scoring for the Mascot Releasing Video of the 2024 International Olympiad of Aritificial Intelligence",
+    "description": "Scoring for the Mascot Releasing Video of the 2025 International Olympiad of Aritificial Intelligence",
     "type": "video",
     "cover": "",
     "link": "https://youtu.be/SUXxeQvTiJE?si=_TguVYxqQF18cTnD"
