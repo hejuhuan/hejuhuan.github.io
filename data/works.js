@@ -59,15 +59,28 @@ window.PORTFOLIO_WORKS = [
     "link": "https://youtu.be/Q78im9XLK2c"
   },
   {
-    "title": "Hello, Z-Loong!",
-    "year": "2025",
-    "category": "Orchestral Scoring",
-    "description": "Scoring for the Mascot Releasing Video of the 2025 International Olympiad of Aritificial Intelligence",
-    "type": "video",
-    "cover": "",
-    "link": "https://youtu.be/SUXxeQvTiJE?si=_TguVYxqQF18cTnD"
-    "link": "https://www.facebook.com/watch/?v=1652858845396103"
-    "link": "https://ioai-official.org/ioai-2025-mascot/"
+  "title": "Hello, Z-Loong!",
+  "year": "2025",
+  "category": "Orchestral Scoring",
+  "description": "Scoring for the Mascot Release Video of the 2025 International Olympiad of Artificial Intelligence.",
+  "type": "video",
+  "cover": "",
+  "links": [
+    {
+      "label": "Watch on YouTube",
+      "url": "https://youtu.be/SUXxeQvTiJE?si=_TguVYxqQF18cTnD"
+    },
+    {
+      "label": "Watch on Facebook",
+      "url": "https://www.facebook.com/watch/?v=1652858845396103"
+    },
+    {
+      "label": "Official Website",
+      "url": "https://ioai-official.org/ioai-2025-mascot/"
+    }
+  ]
+},
+  
   },
   {
     "title": "Kaleidoscope",
