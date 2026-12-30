@@ -163,123 +163,267 @@ display: none;
 
 
 
-/* =================================
-BEYOND MUSIC — CATEGORY LIST
-================================= */
-
-.beyond-content {
-padding: 20px 6vw 120px;
+/* =========================================
+   BEYOND MUSIC — EDITORIAL BANNER DESIGN
+========================================= */
+.beyond-page {
+  width: 100%;
+  overflow: hidden;
 }
-
-.beyond-label {
-display: flex;
-justify-content: space-between;
-align-items: center;
-
-padding-bottom: 18px;
-border-bottom: 1px solid var(–line);
-
-font-family: ‘DM Mono’, monospace;
-font-size: 10px;
-letter-spacing: 0.12em;
-opacity: 0.65;
+/* INTRO */
+.beyond-intro {
+  padding: 105px 8vw 75px;
+  border-bottom: 1px solid var(--line);
 }
-
-.beyond-list {
-width: 100%;
+.beyond-kicker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-family: 'DM Mono', monospace;
+  font-size: 11px;
+  letter-spacing: 0.16em;
+  opacity: 0.65;
 }
-
-.beyond-row {
-display: grid;
-grid-template-columns: 80px 1fr 40px;
-align-items: center;
-
-min-height: 145px;
-padding: 25px 15px;
-
-border-bottom: 1px solid var(–line);
-
-color: inherit;
-text-decoration: none;
-
-transition: padding 0.35s ease;
+.beyond-intro h1 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(85px, 15vw, 190px);
+  font-weight: 700;
+  line-height: 0.88;
+  letter-spacing: -0.09em;
+  margin: 65px 0 55px;
 }
-
-.beyond-number {
-font-family: ‘DM Mono’, monospace;
-font-size: 12px;
-opacity: 0.45;
+.beyond-intro h1 span {
+  font-weight: 400;
+  opacity: 0.42;
 }
-
-.beyond-info h2 {
-font-size: clamp(30px, 4vw, 48px);
-font-weight: 700;
-letter-spacing: -0.05em;
-margin: 0 0 8px;
+.beyond-intro-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 30px;
 }
-
-.beyond-info p {
-font-size: 13px;
-opacity: 0.6;
-margin: 0;
+.beyond-intro-bottom p {
+  max-width: 390px;
+  font-size: 15px;
+  line-height: 1.8;
+  opacity: 0.7;
+  margin: 0;
 }
-
-.beyond-arrow {
-text-align: right;
-font-size: 25px;
-opacity: 0.5;
-
-transition: transform 0.3s ease,
-opacity 0.3s ease;
+.beyond-intro-bottom > span {
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  opacity: 0.5;
+  white-space: nowrap;
 }
-
-.beyond-row:hover {
-padding-left: 28px;
-padding-right: 28px;
+/* BANNER LIST */
+.beyond-sections {
+  padding: 35px 8vw 80px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
 }
-
-.beyond-row:hover .beyond-arrow {
-opacity: 1;
-transform: translate(5px, -5px);
+/* INDIVIDUAL BANNER */
+.beyond-banner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 245px;
+  padding: 42px 5vw;
+  border: 1px solid var(--line);
+  text-decoration: none;
+  color: inherit;
+  overflow: hidden;
+  transition:
+    background 0.45s ease,
+    transform 0.45s cubic-bezier(.2,.7,.2,1),
+    border-color 0.45s ease;
 }
-
-.beyond-row:hover .beyond-info h2 {
-opacity: 0.65;
+/* Alternating alignment */
+.banner-right {
+  margin-left: 12%;
+  margin-right: 0;
 }
-
-.beyond-content .callout {
-margin-top: 100px;
+.banner-left {
+  margin-left: 0;
+  margin-right: 12%;
 }
-
+/* Number */
+.banner-number {
+  position: absolute;
+  top: 27px;
+  left: 28px;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.1em;
+  opacity: 0.45;
+}
+/* Content */
+.banner-content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+.banner-category {
+  display: block;
+  font-family: 'DM Mono', monospace;
+  font-size: 10px;
+  letter-spacing: 0.16em;
+  opacity: 0.55;
+  margin-bottom: 15px;
+}
+.banner-content h2 {
+  font-family: 'Manrope', sans-serif;
+  font-size: clamp(48px, 7vw, 88px);
+  line-height: 0.95;
+  letter-spacing: -0.07em;
+  font-weight: 700;
+  margin: 0;
+  transition:
+    transform 0.45s ease,
+    letter-spacing 0.45s ease;
+}
+.banner-subtitle {
+  font-size: 13px;
+  opacity: 0.58;
+  margin-top: 15px;
+  transition: opacity 0.3s ease;
+}
+/* Hidden detail */
+.banner-detail {
+  max-height: 0;
+  overflow: hidden;
+  opacity: 0;
+  transform: translateY(12px);
+  transition:
+    max-height 0.45s ease,
+    opacity 0.4s ease,
+    transform 0.4s ease;
+}
+.banner-detail span {
+  display: block;
+  max-width: 460px;
+  font-size: 13px;
+  line-height: 1.8;
+  opacity: 0.8;
+  padding-top: 10px;
+}
+/* Arrow */
+.banner-arrow {
+  position: absolute;
+  right: 5%;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 30px;
+  opacity: 0.45;
+  transition:
+    transform 0.4s ease,
+    opacity 0.4s ease;
+}
+/* HOVER INTERACTION */
+.beyond-banner:hover {
+  background: #e9e7e0;
+  border-color: transparent;
+  transform: translateY(-4px);
+}
+.beyond-banner:hover .banner-content h2 {
+  transform: translateX(8px);
+  letter-spacing: -0.045em;
+}
+.beyond-banner:hover .banner-subtitle {
+  opacity: 0.35;
+}
+.beyond-banner:hover .banner-detail {
+  max-height: 80px;
+  opacity: 1;
+  transform: translateY(0);
+}
+.beyond-banner:hover .banner-arrow {
+  opacity: 1;
+  transform: translate(8px, -50%);
+}
+/* Alternating text alignment */
+.banner-left .banner-content {
+  text-align: left;
+}
+.banner-right .banner-content {
+  text-align: right;
+}
+.banner-right .banner-detail {
+  display: flex;
+  justify-content: flex-end;
+}
+.banner-right .banner-detail span {
+  text-align: right;
+}
+/* ENDNOTE */
+.beyond-endnote {
+  margin: 0 8vw;
+  padding: 22px 0 35px;
+  border-top: 1px solid var(--line);
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  font-family: 'DM Mono', monospace;
+  font-size: 9px;
+  letter-spacing: 0.1em;
+  opacity: 0.5;
+}
 /* MOBILE */
-
-@media (max-width: 650px) {
-
-.beyond-content {
-padding: 10px 5vw 80px;
-}
-
-.beyond-label {
-font-size: 8px;
-}
-
-.beyond-row {
-grid-template-columns: 35px 1fr 25px;
-min-height: 115px;
-padding: 20px 5px;
-}
-
-.beyond-info h2 {
-font-size: 30px;
-}
-
-.beyond-info p {
-font-size: 11px;
-line-height: 1.6;
-}
-
-.beyond-content .callout {
-margin-top: 70px;
-}
-
+@media (max-width: 700px) {
+  .beyond-intro {
+    padding: 75px 7vw 50px;
+  }
+  .beyond-intro h1 {
+    font-size: clamp(75px, 19vw, 125px);
+    margin: 55px 0 40px;
+  }
+  .beyond-intro-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 22px;
+  }
+  .beyond-sections {
+    padding: 25px 6vw 55px;
+    gap: 12px;
+  }
+  .beyond-banner {
+    min-height: 200px;
+    padding: 45px 25px 35px;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .banner-content h2 {
+    font-size: clamp(48px, 13vw, 72px);
+  }
+  .banner-right .banner-content,
+  .banner-left .banner-content {
+    text-align: left;
+  }
+  .banner-right .banner-detail {
+    justify-content: flex-start;
+  }
+  .banner-right .banner-detail span {
+    text-align: left;
+  }
+  .banner-arrow {
+    right: 22px;
+    top: 28px;
+    font-size: 22px;
+    transform: none;
+  }
+  /* Touch devices: keep descriptions visible */
+  .banner-detail {
+    max-height: 80px;
+    opacity: 0.8;
+    transform: none;
+  }
+  .banner-subtitle {
+    opacity: 0.55;
+  }
+  .beyond-endnote {
+    margin: 0 6vw;
+    flex-direction: column;
+    gap: 10px;
+  }
 }
