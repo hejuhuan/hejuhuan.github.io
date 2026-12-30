@@ -66,6 +66,8 @@ window.PORTFOLIO_WORKS = [
     "type": "video",
     "cover": "",
     "link": "https://youtu.be/SUXxeQvTiJE?si=_TguVYxqQF18cTnD"
+    "link": "https://www.facebook.com/watch/?v=1652858845396103"
+    "link": "https://ioai-official.org/ioai-2025-mascot/"
  },
   {
     "title": "Kaleidoscope",
@@ -75,7 +77,15 @@ window.PORTFOLIO_WORKS = [
     "type": "video",
     "cover": "",
     "link": "https://youtu.be/KvFVnuTjpp8?si=f25caCHbBaacySnT"
-
+ },
+  {
+    "title": "Meow Track",
+    "year": "2025",
+    "category": "Soundtrack · Production",
+    "description": "Commissioned Soundtrack for the 2025 iGEM project at BNDS",
+    "type": "video",
+    "cover": "",
+    "link": "https://video.igem.org/w/9q8PreqgYER9d1EFotzvta"
     
   }
 ];
