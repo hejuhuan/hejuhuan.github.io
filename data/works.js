@@ -68,7 +68,7 @@ window.PORTFOLIO_WORKS = [
     "link": "https://youtu.be/SUXxeQvTiJE?si=_TguVYxqQF18cTnD"
     "link": "https://www.facebook.com/watch/?v=1652858845396103"
     "link": "https://ioai-official.org/ioai-2025-mascot/"
- },
+  },
   {
     "title": "Kaleidoscope",
     "year": "2024",
@@ -77,7 +77,7 @@ window.PORTFOLIO_WORKS = [
     "type": "video",
     "cover": "",
     "link": "https://youtu.be/KvFVnuTjpp8?si=f25caCHbBaacySnT"
- },
+  },
   {
     "title": "Meow Track",
     "year": "2025",
