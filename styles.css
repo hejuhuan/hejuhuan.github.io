@@ -427,3 +427,74 @@ display: none;
     gap: 10px;
   }
 }
+
+
+/* =========================================
+   HOMEPAGE — GIANT CHINESE NAME WATERMARK
+========================================= */
+.home-hero {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+}
+/* Giant background name */
+.hero-name-watermark {
+  position: absolute;
+  z-index: -1;
+  top: 34%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 100%;
+  text-align: center;
+  pointer-events: none;
+  user-select: none;
+  white-space: nowrap;
+}
+.watermark-pinyin {
+  display: block;
+  font-family: 'DM Mono', monospace;
+  font-size: clamp(9px, 1.1vw, 14px);
+  letter-spacing: 0.45em;
+  margin-bottom: -0.02em;
+  opacity: 0.35;
+}
+.watermark-name {
+  display: block;
+  font-family:
+    "Noto Sans SC",
+    "PingFang SC",
+    "Microsoft YaHei",
+    sans-serif;
+  font-size: clamp(180px, 29vw, 440px);
+  font-weight: 800;
+  line-height: 0.95;
+  letter-spacing: 0.015em;
+  opacity: 0.085;
+  white-space: nowrap;
+}
+/* Keep foreground content above watermark */
+.hero-kicker,
+.hero-layout,
+.hero-bottom {
+  position: relative;
+  z-index: 1;
+}
+/* Adjust English headline */
+.hero-main-title h2 {
+  position: relative;
+  z-index: 2;
+}
+/* MOBILE */
+@media (max-width: 650px) {
+  .hero-name-watermark {
+    top: 30%;
+  }
+  .watermark-name {
+    font-size: 29vw;
+    letter-spacing: 0;
+  }
+  .watermark-pinyin {
+    font-size: 8px;
+    letter-spacing: 0.3em;
+  }
+}
