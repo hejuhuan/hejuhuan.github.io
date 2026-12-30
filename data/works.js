@@ -2,8 +2,8 @@
 window.PORTFOLIO_WORKS = [
   {
     "title": "Abyssus",
-    "year": "",
-    "category": "Composition · Orchestral / Electronic",
+    "year": "2025",
+    "category": "Orchestral Composition",
     "description": "A work inspired by DREDGE and the atmosphere of the deep ocean.",
     "intro": "A composition exploring the mystery, scale, and atmosphere of the deep ocean.",
     "fullDescription": "Add a longer artist statement here: describe the concept, musical materials, instrumentation, and creative process.",
@@ -13,8 +13,8 @@ window.PORTFOLIO_WORKS = [
   },
   {
     "title": "Urbs Arborum",
-    "year": "",
-    "category": "Composition",
+    "year": "2025",
+    "category": "Chamber Music Composition",
     "description": "An original composition exploring an imagined city of trees.",
     "intro": "A musical exploration of an imagined urban landscape shaped by trees and nature.",
     "fullDescription": "Add a longer artist statement here: describe the concept, musical materials, instrumentation, and creative process.",
@@ -24,8 +24,8 @@ window.PORTFOLIO_WORKS = [
   },
   {
     "title": "Autumn Thoughts",
-    "year": "",
-    "category": "Composition",
+    "year": "2025",
+    "category": "Atonal Composition",
     "description": "An original composition.",
     "type": "soon",
     "cover": "",
@@ -33,7 +33,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     "title": "Simple Step",
-    "year": "",
+    "year": "2026",
     "category": "One-man-band · Cover · Production",
     "description": "A Vulfpeck cover performed, recorded, mixed, and mastered by Juhuan He at the University of Michigan.",
     "type": "video",
@@ -42,7 +42,7 @@ window.PORTFOLIO_WORKS = [
   },
   {
     "title": "Saima",
-    "year": "",
+    "year": "2026",
     "category": "Arrangement · Recording",
     "description": "A jazz-trio arrangement for drums, piano, and suona, featuring reharmonization and a Latin-influenced piano approach.",
     "type": "video",
@@ -51,11 +51,31 @@ window.PORTFOLIO_WORKS = [
   },
   {
     "title": "Song of the Sea",
-    "year": "",
+    "year": "2024",
     "category": "Arrangement · Recording",
     "description": "A new arrangement for viola, developed through recording and audio production.",
     "type": "video",
     "cover": "",
     "link": "https://youtu.be/Q78im9XLK2c"
+  },
+  {
+    "title": "Hello, Z-Loong!",
+    "year": "2024",
+    "category": "Orchestral Scoring",
+    "description": "Scoring for the Mascot Releasing Video of the 2024 International Olympiad of Aritificial Intelligence",
+    "type": "video",
+    "cover": "",
+    "link": "https://youtu.be/SUXxeQvTiJE?si=_TguVYxqQF18cTnD"
+ },
+  {
+    "title": "Kaleidoscope",
+    "year": "2024",
+    "category": "Bossa Nova · Orchestral · Electronics · Production",
+    "description": "Commissioned Theme Song for 2024 BNDS Carnival",
+    "type": "video",
+    "cover": "",
+    "link": "https://youtu.be/KvFVnuTjpp8?si=f25caCHbBaacySnT"
+
+    
   }
 ];
